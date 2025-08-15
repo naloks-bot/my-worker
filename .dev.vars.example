@@ -1,0 +1,3 @@
+# Rename this file to .dev.vars and add your Cloudflare credentials
+# CLOUDFLARE_ACCOUNT_ID=your-account-id-here
+# CLOUDFLARE_API_TOKEN=your-api-token-here

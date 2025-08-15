@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Image Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text to Image Generator</h1>
+        <p>Powered by Cloudflare Workers and Flux AI Model</p>
+        
+        <form id="imageForm">
+            <div class="form-group">
+                <label for="prompt">Image Prompt:</label>
+                <textarea id="prompt" name="prompt" required placeholder="Describe the image you want to generate..."></textarea>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="steps">Steps:</label>
+                    <input type="number" id="steps" name="steps" min="1" max="20" value="8" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="aspectRatio">Aspect Ratio:</label>
+                    <select id="aspectRatio" name="aspectRatio" required>
+                        <option value="1:1">Square (1:1)</option>
+                        <option value="16:9">Landscape (16:9)</option>
+                        <option value="9:16">Portrait (9:16)</option>
+                        <option value="4:3">Standard (4:3)</option>
+                        <option value="3:2">Photo (3:2)</option>
+                    </select>
+                </div>
+            </div>
+            
+            <button type="submit" id="generateBtn">Generate Image</button>
+        </form>
+        
+        <div id="loading" class="hidden">
+            <p>Generating your image... This may take a few seconds.</p>
+            <div class="spinner"></div>
+        </div>
+        
+        <div id="result" class="hidden">
+            <h2>Your Generated Image</h2>
+            <img id="generatedImage" alt="Generated image">
+            <button id="downloadBtn">Download Image</button>
+        </div>
+        
+        <div id="error" class="hidden">
+            <p class="error-message"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

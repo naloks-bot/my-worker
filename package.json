@@ -1,0 +1,23 @@
+{
+  "name": "text-to-image-flux",
+  "version": "1.0.0",
+  "description": "A text to image generator using Cloudflare Workers and the Flux AI model",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler preview"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "text-to-image",
+    "flux"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.60.3"
+  }
+}
